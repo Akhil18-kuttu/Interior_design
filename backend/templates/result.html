@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Interior Results</title>
+</head>
+<body style="text-align:center;">
+  <h2>Detected Style: {{ detected_style }}</h2>
+  <h3>Original Room</h3>
+  <img src="{{ url_for('static', filename='uploads/' + uploaded_image) }}" width="400">
+  
+  <h3>AI-Generated Interior</h3>
+  <img src="{{ url_for('static', filename='uploads/' + styled_image) }}" width="400">
+  
+  <br><br>
+  <a href="/">Upload Another</a>
+</body>
+</html>
